@@ -1,0 +1,16 @@
+metric,value
+total_examples,74
+questions_retained,74
+questions_rewritten,72
+examples_removed,6
+examples_sebi_lodr_master_circular_2026.txt,18
+examples_sebi_mutual_funds_master_circular_2026.txt,22
+examples_sebi_stock_brokers_master_circular_2025.txt,18
+examples_sebi_portfolio_managers_master_circular_2025.txt,8
+examples_sebi_non_convertible_securities_master_circular_2025.txt,8
+average_instruction_word_count,14.932432432432432
+average_response_word_count,42.770270270270274
+duplicate_instruction_count,0
+examples_with_source_attribution,74
+jsonl_syntax_and_fields_validated,True
+source_pages_and_excerpts_validated,True

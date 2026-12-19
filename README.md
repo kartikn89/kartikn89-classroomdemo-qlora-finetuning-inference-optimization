@@ -82,6 +82,24 @@ This project is being developed incrementally:
 - Keep prompts and benchmark settings consistent when comparing configurations.
 - Preserve source references so generated regulatory answers can be checked against the documents.
 
+## Instruction dataset generation
+
+Run `uv run --active python src/generate_instruction_dataset.py` to create
+`data/instruction_dataset.jsonl`. The script scans the five cleaned documents
+by page marker, looks for a short list of regulatory topics, and keeps only
+source sentences that contain explicit requirement language such as “shall”
+or “must”. Each response is an extract from its cited source; the script does
+not use an external language model or add facts from outside the documents.
+
+The script also writes `reports/instruction_dataset_validation.csv` with the
+source file, page, excerpt, and question, plus
+`reports/instruction_dataset_statistics.csv` with per-document counts, word
+count averages, and duplicate checks. The question wording is generated from
+simple templates, so examples are extractive and can sound repetitive. Topic
+matching is deliberately conservative: it may produce fewer than 100 examples
+when a topic has no clear matching requirement sentence. Review each cited
+passage against the source document before using the data for fine-tuning.
+
 ## Status
 
 **Current stage:** Project setup and environment validation.
