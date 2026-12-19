@@ -1,0 +1,12 @@
+metric,value
+original_pdf_count,5
+original_page_count,1860
+original_character_count,3450998
+pages_removed_by_length_filter,14
+duplicate_pages_removed,0
+non_english_pages_removed,0
+total_pages_removed,14
+final_document_count,5
+final_page_count,1846
+final_character_count,3486697
+final_word_count,511757

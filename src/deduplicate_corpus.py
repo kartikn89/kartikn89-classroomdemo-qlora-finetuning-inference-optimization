@@ -67,7 +67,11 @@ def main():
             encoding="utf-8"
         )
 
-    duplicate_df = pd.DataFrame(duplicate_records)
+    # Keep the report readable by pandas even when no pages are duplicated.
+    duplicate_df = pd.DataFrame(
+        duplicate_records,
+        columns=["document", "duplicate_of", "hash"]
+    )
 
     duplicate_df.to_csv(
         REPORT_DIR / "duplicate_pages.csv",
